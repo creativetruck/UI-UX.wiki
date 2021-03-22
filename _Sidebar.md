@@ -4,3 +4,4 @@
 * [Structure](https://github.com/creativetruck/UI-UX/wiki/04)
 * [Skeleton](https://github.com/creativetruck/UI-UX/wiki/05)
 * [Plan](https://github.com/creativetruck/UI-UX/wiki/06)
+* [A/B Testing et Data Metrics](https://github.com/creativetruck/UI-UX/wiki/07)
